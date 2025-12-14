@@ -1,5 +1,3 @@
-# Getting Started - Debian
-
 This guide will walk through all setup steps to get the application up and running locally on your Debian machine.
 
 ## Install Node Version Manager (NVM)
